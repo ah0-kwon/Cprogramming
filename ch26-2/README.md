@@ -40,7 +40,7 @@ int main(void)
 ### 출처
 https://www.tcpschool.com/c/c_compile_condCompile
 ### 소스코드 설명
-```
+```c
 #include <stdio.h> // 헤더파일 선언
 #define PI 3.14  // PI를 정의하는 줄, 주석 처리하면 PI가 정의되지 않은 것으로 판단
 
