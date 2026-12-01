@@ -32,8 +32,31 @@ int main(void)
 ##  #if ~#elif ~ #endif 지시자를 사용하는 구체적인 사례를 설명하라.
 ## 위 사례에 맞는 예제를 인터넷에서 찾아서 실행해보고 소스코드를 자세히 설명하라.
 ### 출처
+https://www.tcpschool.com/c/c_compile_condCompile
 ### 소스코드 설명
+```
+#include <stdio.h> // 헤더파일 선언
+#define COND 2 // COND를 2로 정의
+
+int main(void)
+{
+    #if COND == 1
+        // COND가 1일 때만 포함되므로 제외됨
+        puts("매크로 상수 COND가 선언되어 있으며 그 값은 1입니다.");
+    #elif COND == 2
+        // COND가 2이므로 이 구간이 컴파일에 포함됨
+        puts("매크로 상수 COND가 선언되어 있으며 그 값은 2입니다.");
+    #elif COND == 3
+        // 앞의 COND == 2가 참이므로 검사하지 않고 제외됨
+        puts("매크로 상수 COND가 선언되어 있으며 그 값은 3입니다.");
+    #endif // 조건부 컴파일 구간을 닫음
+    return 0; // 프로그램 정상 종료
+}
+```
 ### 실행 결과
+
+<img width="638" height="56" alt="스크린샷 2026-12-01 220912" src="https://github.com/user-attachments/assets/6aee4b0c-86d8-485e-940d-be7dcc4b7333" />
+
 # 실습과제4
 ## #ifdef ~ #endif 지시자를 사용하는 구체적인 사례를 설명하라.
 ## 위 사례에 맞는 예제를 인터넷에서 찾아서 실행해보고 소스코드를 자세히 설명하라.
@@ -52,8 +75,8 @@ int main(void)
     #else
         // PI가 정의되지 않았을 때만 컴파일에 포함
         puts("매크로 상수 PI가 선언되어 있지 않습니다.");
-    #endif
-    return 0;
+    #endif // 조건부 컴파일 구간을 닫음
+    return 0; // 프로그램 정상 종료
 }
 ```
 ### 실행 결과
