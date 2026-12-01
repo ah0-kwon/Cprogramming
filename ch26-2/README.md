@@ -20,6 +20,9 @@ int main(void)
 }
 ```
 ### 실행 결과
+
+<img width="292" height="50" alt="스크린샷 2026-12-01 215119" src="https://github.com/user-attachments/assets/9a7d03da-9f41-43cd-b799-a7045aa98f16" />
+
 # 실습과제2
 ## 헤더파일의 중복 포함문제 왜 발생하는지 설명하라.
 헤더파일 안에는 또 다른 헤더파일이 포함될 수 있어서 여러 개의 헤더파일을 include하다 보면 동일한 헤더파일을 중복포함하는 경우가 발생한다.
