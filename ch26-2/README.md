@@ -38,5 +38,24 @@ int main(void)
 ## #ifdef ~ #endif 지시자를 사용하는 구체적인 사례를 설명하라.
 ## 위 사례에 맞는 예제를 인터넷에서 찾아서 실행해보고 소스코드를 자세히 설명하라.
 ### 출처
+https://www.tcpschool.com/c/c_compile_condCompile
 ### 소스코드 설명
+```
+#include <stdio.h> // 헤더파일 선언
+#define PI 3.14  // PI를 정의하는 줄, 주석 처리하면 PI가 정의되지 않은 것으로 판단
+
+int main(void)
+{
+    #ifdef PI
+        // PI가 정의됐을 때만 컴파일에 포함됩니다.
+        printf("매크로 상수 PI가 선언되어 있으며 그 값은 %.2f입니다.\n", PI);
+    #else
+        // PI가 정의되지 않았을 때만 컴파일에 포함됩니다.
+        puts("매크로 상수 PI가 선언되어 있지 않습니다.");
+    #endif
+    return 0;
+}
+```
 ### 실행 결과
+
+<img width="635" height="56" alt="스크린샷 2026-12-01 220230" src="https://github.com/user-attachments/assets/a9771902-6896-4438-9397-98ce7b414c84" />
