@@ -34,7 +34,7 @@ int main(void)
 ### 출처
 https://www.tcpschool.com/c/c_compile_condCompile
 ### 소스코드 설명
-```
+```c
 #include <stdio.h> // 헤더파일 선언
 #define COND 2 // COND를 2로 정의
 
