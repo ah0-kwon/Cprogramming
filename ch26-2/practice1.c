@@ -12,7 +12,6 @@ int main(void)
 {
     int result;
     int num_01 = 15, num_02 = 7;  
-
     result = SUB(num_01, num_02);
     PRT(result);
     return 0;
