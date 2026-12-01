@@ -47,10 +47,10 @@ https://www.tcpschool.com/c/c_compile_condCompile
 int main(void)
 {
     #ifdef PI
-        // PI가 정의됐을 때만 컴파일에 포함됩니다.
+        // PI가 정의됐을 때만 컴파일에 포함
         printf("매크로 상수 PI가 선언되어 있으며 그 값은 %.2f입니다.\n", PI);
     #else
-        // PI가 정의되지 않았을 때만 컴파일에 포함됩니다.
+        // PI가 정의되지 않았을 때만 컴파일에 포함
         puts("매크로 상수 PI가 선언되어 있지 않습니다.");
     #endif
     return 0;
