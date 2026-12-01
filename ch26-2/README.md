@@ -5,6 +5,20 @@
 ### 출처
 https://www.tcpschool.com/c/c_prepro_macroFunc
 ### 소스코드 설명
+```c
+#include <stdio.h> // 헤더파일 선언
+#define SUB(X,Y) X-Y // 두 인수를 빼는 SUB 매크로 함수 정의
+#define PRT(X) printf("계산 결과는 %d입니다.\n", X) // 결과를 출력하는 PRT 매크로 함수 정의
+
+int main(void) 
+{
+    int result; // 계산 결과를 저장할 정수형 변수 result를 선언
+    int num_01 = 15, num_02 = 7; // num_01에는 15, num_02에는 7을 저장
+    result = SUB(num_01, num_02); // SUB가 num_01 - num_02로 치환되어 8을 result에 저장
+    PRT(result); // PRT가 printf 문으로 치환되어 계산 결과를 출력
+    return 0; // 프로그램 정상 종료
+}
+```
 ### 실행 결과
 # 실습과제2
 ## 헤더파일의 중복 포함문제 왜 발생하는지 설명하라.
