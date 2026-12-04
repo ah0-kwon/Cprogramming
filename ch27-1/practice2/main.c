@@ -3,3 +3,14 @@
 // 날  짜  :  2026년 12월4일
 // 작성자  :  2600015 권아영
 // **********************************************
+
+#include "mylib.h"
+int main(void)
+{
+    int x;
+    double y;
+    x = input();
+    y = calculate(x);
+    print(y);
+    return 0;
+}
