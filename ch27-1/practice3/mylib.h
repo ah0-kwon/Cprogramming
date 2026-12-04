@@ -4,3 +4,15 @@
 // 작성자  :  2600015 권아영
 // **********************************************
 
+#ifndef MYLIB_H
+#define MYLIB_H
+
+typedef struct student {
+    char name[20];
+    int grade;
+} Student;
+
+void get_data(Student* s);
+Student get_first(Student* s);
+
+#endif
