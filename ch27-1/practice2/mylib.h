@@ -4,3 +4,11 @@
 // 작성자  :  2600015 권아영
 // **********************************************
 
+#ifndef MYLIB_H
+#define MYLIB_H
+
+int input(void);
+double calculate(int x);
+void print(double value);
+
+#endif
