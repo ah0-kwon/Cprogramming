@@ -12,6 +12,7 @@
 int input(void)
 {
     int num;
+    printf("정수 입력: ");
     scanf("%d", &num);
     return num;
 }
@@ -24,5 +25,5 @@ int max(int num1, int num2)
 }
 void print(int num)
 {
-    printf("%d\n", num);
+    printf("큰 수는 %d\n", num);
 }
