@@ -8,8 +8,6 @@
 #pragma warning(disable:6031)
 #include <stdio.h>
 #include <string.h>
-#include "mylib.h"
-
 void get_data(Student* s)
 {
     int i;
