@@ -4,8 +4,6 @@
 // 작성자  :  2600015 권아영
 // **********************************************
 
-#define _CRT_SECURE_NO_WARNINGS
-#pragma warning(disable:6031)
 #include <stdio.h>
 #include "mylib.h"
 int main(void)
